@@ -23,6 +23,7 @@ if (!isset($_SESSION['user_id'])) {
       <li><a href="#">Dashboard</a></li>
       <li><a href="#">User</a></li>
       <li><a href="berita.php">Berita</a></li>
+      <li><a href="kategori.php">Kategori</a></li>
       <li><a href="#">Galeri</a></li>
       <li><a href="logout.php" class="logout">Logout</a></li>
     </ul>
